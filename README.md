@@ -50,9 +50,9 @@ Suricata зафиксировал атаку при nmap -sV.
 ![Задание 1](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task1_2.jpg)
 
 Fail2ban ничего не показывает, потому что атаки через подключение по ssh не было
-![Задание 1](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task1_3.png)
+![Задание 1](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task1_3.jpg)
 
-
+jpg
 ## Задание 2. 
 
 Проведите атаку на подбор пароля для службы SSH:  
@@ -80,12 +80,12 @@ hydra -L users.txt -P pass.txt < ip-адрес > ssh
 
 Проводим атаку, используя hydra
 
-![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_0.png)
+![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_0.jpg)
 
 Лог с fail2ban: 
-![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_1.png)
+![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_1.jpg)
 Лог с syricata:
-![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_2.png)
+![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_2.jpg)
 
 При выполнении атаки перебора пароля с использованием hydra с IP-адреса 192.168.56.101 были зафиксированы множественные неудачные попытки аутентификации.  
 В логах Fail2Ban:  
@@ -100,4 +100,4 @@ SURICATA Applayer Detect protocol only one direction
 
 В бан листе можно увидить IP kali-linux
 
-![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_3.png)
+![Задание 2](https://github.com/SKISHCHENKO/13-03-HW/blob/main/img/task2_3.jpg)
